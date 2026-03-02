@@ -1,0 +1,13 @@
+.DS_Store
+*/*.beam
+*/*.ez
+*/config/*.env
+*/config/*.secret.exs
+*/cover
+*/db
+*/deps
+*/doc
+*/log
+*/releases
+*/_build
+*/erl_crash.dump
